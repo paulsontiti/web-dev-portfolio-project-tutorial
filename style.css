@@ -181,8 +181,8 @@ body.light .project {
   opacity: 1;
   transform: translateY(0);
   position: relative;
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
   gap: 20px;
 }
 .project:hover {
@@ -198,7 +198,7 @@ form {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  width: 400px;
+  width: 90%;
   margin: auto;
 }
 input,
@@ -255,7 +255,6 @@ button {
   opacity: 1;
   transition: all 0.6s ease;
 }
-
 
 .timeline-item.left {
   left: 0;
@@ -325,7 +324,7 @@ button {
   color: red;
 }
 
-footer{
+footer {
   display: flex;
   justify-content: center;
   margin-bottom: 20px;
@@ -388,5 +387,8 @@ footer{
   .timeline-item.left::before {
     right: -30px;
     left: auto;
+  }
+  form {
+    width: 70%;
   }
 }
