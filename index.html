@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paulson | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ScrollReveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Vanilla Tilt -->
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <nav class="navbar">
+        <h2 class="logo">Paulson</h2>
+        <div class="nav-div-mobile" id="navLinksMobile">
+          <ul class="nav-links-mobile" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resume">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resume">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="menu-toggle" id="menuToggle">☰</div>
+        </div>
+        <div class="nav-div">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resume">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="theme-toggle" id="themeToggle">🌙</div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div id="particles-js"></div>
+      <h1>Hi, I'm <span>Paulson</span></h1>
+      <h2><span id="typing"></span></h2>
+      <p>I build high performance web applications & digital experiences.</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate frontend developer specializing in modern web
+        technologies. I build scalable, interactive, and performance-driven
+        applications.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section">
+      <h2>Skills</h2>
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar">
+          <div class="progress html"><span class="percent">0%</span></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar">
+          <div class="progress css"><span class="percent">0%</span></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar">
+          <div class="progress js"><span class="percent">0%</span></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>React / Next.js</p>
+        <div class="bar">
+          <div class="progress react"><span class="percent">0%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / TIMELINE -->
+    <section id="resume" class="resume section">
+      <h2>My Experience</h2>
+      <a href="cv.pdf" download class="btn download-cv">Download CV</a>
+
+      <div class="timeline">
+        <div class="timeline-item left">
+          <div class="icon">🎓</div>
+          <h3>Junior Web Developer</h3>
+          <span>2020 - 2021</span>
+          <p>
+            Built responsive websites and learned modern JavaScript frameworks.
+          </p>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="icon">💻</div>
+          <h3>Frontend Developer</h3>
+          <span>2021 - 2023</span>
+          <p>
+            Worked on React/Next.js apps, UI/UX improvements, and dynamic web
+            projects.
+          </p>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="icon">🏆</div>
+          <h3>AI & Fintech Projects</h3>
+          <span>2023 - Present</span>
+          <p>
+            Developing AI-powered web apps and fintech dashboards for real-world
+            users.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+      <h2>Projects</h2>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+      </div>
+
+      <div class="project-container" id="githubProjects"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Paulson Portfolio</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
