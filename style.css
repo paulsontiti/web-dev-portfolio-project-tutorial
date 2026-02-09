@@ -59,8 +59,8 @@ body.light .project {
 .nav-links-mobile {
   display: none;
   position: absolute;
-  top: 40px;
-  right: -130px;
+  top: 50px;
+  right: -100px;
   z-index: 1000;
 }
 .nav-links {
